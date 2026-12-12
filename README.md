@@ -146,15 +146,6 @@ The integration suite (`server/tests/api.test.js`) spins up an isolated in-memor
 
 ---
 
-## Screenshots & Demonstration
-
-> Add screenshots or a short screen recording of the running application here before final submission:
-> - Marketplace view with category filters and organic badges
-> - Farmer Studio dashboard with KPIs and Add Harvest modal
-> - Buyer Order tracking & status progression
-
----
-
 ## Known Limitations
 
 1. **Image Uploads**: Produce listings currently use structured metadata and category badges rather than binary image uploads (which would require cloud object storage such as S3/Cloudinary in production).
